@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerlando Aryaf — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <span class="logo">Gerlando</span>
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="avatar-ring">
+        <div class="avatar" id="avatarEl">GA</div>
+      </div>
+      <h1 class="hero-name">Gerlando Aryaf</h1>
+      <p class="hero-title">Backend Developer</p>
+      <p class="hero-location">📍 Bogor, Indonesia</p>
+      <p class="hero-desc">Saya ubah ide jadi sistem — clean code, solid architecture, real impact.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">Lihat Project</a>
+        <a href="#contact" class="btn-outline">Hubungi Saya</a>
+        <a href="#" class="btn-outline btn-icon">📄 CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <span class="section-label">About</span>
+      <h2 class="section-title">Tentang Saya</h2>
+      <p class="section-text">
+        Saya seorang Backend Developer dengan pengalaman membangun sistem yang solid, scalable, dan reliable.
+        Spesialisasi saya adalah <strong>API, database, arsitektur server, dan logika bisnis yang bersih</strong>.
+      </p>
+      <p class="section-text">
+        Saya percaya backend yang baik adalah fondasi dari produk digital yang reliable.
+        Fokus saya: kode bersih, arsitektur terstruktur, dan performa optimal.
+      </p>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Tahun Pengalaman</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Project Selesai</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Klien Puas</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <span class="section-label">Skills</span>
+      <h2 class="section-title">Tech Stack</h2>
+      
+      <!-- Skills with Progress Bars -->
+      <div class="skills-container">
+        <h3 class="skills-subtitle">Backend & Languages</h3>
+        <div class="skills-list">
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">Java</span>
+              <span class="skill-level">Expert (90%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">C# / .NET</span>
+              <span class="skill-level">Advanced (85%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">Laravel / PHP</span>
+              <span class="skill-level">Advanced (80%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">Spring Boot</span>
+              <span class="skill-level">Advanced (85%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="skills-subtitle">Database & DevOps</h3>
+        <div class="skills-list">
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">SQL / Database (MySQL, PostgreSQL)</span>
+              <span class="skill-level">Expert (90%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">REST API Design</span>
+              <span class="skill-level">Expert (90%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">Docker & Containerization</span>
+              <span class="skill-level">Intermediate (70%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 70%;"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span class="skill-name">Git & Version Control</span>
+              <span class="skill-level">Expert (90%)</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="skills-subtitle mt-3">Tech Stack Icons</h3>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-icon">☕</span><span>Java</span></div>
+        <div class="skill-card"><span class="skill-icon">#</span><span>C#</span></div>
+        <div class="skill-card"><span class="skill-icon">🎯</span><span>Laravel</span></div>
+        <div class="skill-card"><span class="skill-icon">🐘</span><span>PHP</span></div>
+        <div class="skill-card"><span class="skill-icon">🗄️</span><span>SQL / Database</span></div>
+        <div class="skill-card"><span class="skill-icon">🔗</span><span>REST API</span></div>
+        <div class="skill-card"><span class="skill-icon">⎔</span><span>Git &amp; GitHub</span></div>
+        <div class="skill-card"><span class="skill-icon">🐳</span><span>Docker</span></div>
+        <div class="skill-card"><span class="skill-icon">🔧</span><span>.NET / Spring</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <span class="section-label">Projects</span>
+      <h2 class="section-title">Project Terbaru</h2>
+      
+      <!-- Project Search & Filter -->
+      <div class="projects-search-section">
+        <div class="search-box">
+          <input type="text" id="projectSearch" placeholder="🔍 Cari project..." class="search-input">
+        </div>
+        
+        <div class="filter-section">
+          <h4 class="filter-title">Filter by Technology:</h4>
+          <div class="filter-checkboxes">
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="java"> Java
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="spring"> Spring Boot
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="csharp"> C#
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="dotnet"> .NET
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="laravel"> Laravel
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="php"> PHP
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="mysql"> MySQL
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="tech-filter" value="postgresql"> PostgreSQL
+            </label>
+          </div>
+        </div>
+        
+        <button class="btn-reset-filter" id="resetFilter">Reset Filter</button>
+        <div class="filter-results-count" id="resultsCount"></div>
+      </div>
+      
+      <!-- Basic Filter Buttons (masih ada) -->
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+        <button class="filter-btn" data-filter="csharp">C#</button>
+        <button class="filter-btn" data-filter="laravel">Laravel</button>
+      </div>
+      
+      <div class="projects-grid" id="projectsGrid">
+        <div class="project-card" data-tags="java,spring,mysql" data-modal="project1">
+          <div class="project-preview" style="background:linear-gradient(135deg,#1e3a5f,#2563eb)" loading="lazy"></div>
+          <div class="project-body">
+            <h4>Nama Project #1</h4>
+            <p>Deskripsi singkat project — masalah yang dipecahkan, tech stack yang dipake, dan hasilnya.</p>
+            <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
+            <div class="project-links">
+              <a href="#" class="project-link project-view-btn" data-modal="project1">Detail →</a>
+              <a href="#" class="project-link">GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-tags="csharp,dotnet,postgresql" data-modal="project2">
+          <div class="project-preview" style="background:linear-gradient(135deg,#1a1a2e,#6c63ff)" loading="lazy"></div>
+          <div class="project-body">
+            <h4>Nama Project #2</h4>
+            <p>Deskripsi singkat project — masalah yang dipecahkan, tech stack yang dipake, dan hasilnya.</p>
+            <div class="project-tags"><span>C#</span><span>.NET</span><span>PostgreSQL</span></div>
+            <div class="project-links">
+              <a href="#" class="project-link project-view-btn" data-modal="project2">Detail →</a>
+              <a href="#" class="project-link">GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-tags="laravel,php,mysql" data-modal="project3">
+          <div class="project-preview" style="background:linear-gradient(135deg,#0f3443,#34e89e)" loading="lazy"></div>
+          <div class="project-body">
+            <h4>Nama Project #3</h4>
+            <p>Deskripsi singkat project — masalah yang dipecahkan, tech stack yang dipake, dan hasilnya.</p>
+            <div class="project-tags"><span>Laravel</span><span>PHP</span><span>MySQL</span></div>
+            <div class="project-links">
+              <a href="#" class="project-link project-view-btn" data-modal="project3">Detail →</a>
+              <a href="#" class="project-link">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="no-projects-message" id="noProjectsMsg" style="display: none;">
+        <p>Tidak ada project yang cocok dengan kriteria pencarian.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE ═══ -->
+  <section class="section section-alt" id="experience">
+    <div class="section-inner">
+      <span class="section-label">Experience</span>
+      <h2 class="section-title">Pengalaman</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <span class="timeline-date">2024 — Sekarang</span>
+            <h4>Frontend Developer — Nama Perusahaan</h4>
+            <p>Deskripsi pekerjaan, stack yang dipake, dan pencapaian utama. Contoh: "Membangun ulang dashboard admin yang ngurangin loading time 40%."</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <span class="timeline-date">2022 — 2024</span>
+            <h4>Junior Developer — Nama Perusahaan</h4>
+            <p>Deskripsi pekerjaan, stack yang dipake, dan pencapaian utama.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <span class="timeline-date">2021 — 2022</span>
+            <h4>Freelance Web Developer</h4>
+            <p>Ngerjain berbagai project landing page, company profile, dan website toko online untuk UMKM.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="section" id="testimonials">
+    <div class="section-inner">
+      <span class="section-label">Testimonials</span>
+      <h2 class="section-title">Kata Mereka</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Nama orangnya profesional banget, ngasih hasil di atas ekspektasi. Bakal kerja sama lagi pasti."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <strong>Nama Klien</strong>
+              <span>Founder, Startup XYZ</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Fast response, kode bersih, dan selalu on time. Highly recommended untuk project web."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">B</div>
+            <div>
+              <strong>Nama Klien</strong>
+              <span>CTO, Agency ABC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section section-alt" id="contact">
+    <div class="section-inner">
+      <span class="section-label">Contact</span>
+      <h2 class="section-title">Hubungi Saya</h2>
+      <p class="section-text">Ada project, ide, atau cuma mau ngobrol? Kirim pesan aja — gue bales secepatnya.</p>
+      
+      <!-- Contact Form -->
+      <div class="contact-form-section">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nama *</label>
+            <input type="text" id="name" name="name" required placeholder="Nama lengkap Anda">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subjek *</label>
+            <input type="text" id="subject" name="subject" required placeholder="Topik pesan">
+            <span class="error-msg" id="subjectError"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Pesan *</label>
+            <textarea id="message" name="message" required placeholder="Tulis pesan Anda di sini..." rows="5"></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+          
+          <button type="submit" class="btn-primary">Kirim Pesan</button>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            ✓ Terima kasih! Pesan Anda sudah dikirim.
+          </div>
+        </form>
+      </div>
+      
+      <div class="contact-divider">atau hubungi langsung:</div>
+      
+      <div class="contact-grid">
+        <a href="mailto:gerlandocorputty@gmail.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          <span>gerlandocorputty@gmail.com</span>
+        </a>
+        <a href="https://github.com/AkuN00b" class="contact-item" target="_blank">
+          <span class="contact-icon">🐙</span>
+          <span>github.com/AkuN00b</span>
+        </a>
+        <a href="#" class="contact-item">
+          <span class="contact-icon">💼</span>
+          <span>LinkedIn (coming soon)</span>
+        </a>
+        <a href="https://wa.me/6288809133573" class="contact-item" target="_blank">
+          <span class="contact-icon">📱</span>
+          <span>+62 888-0913-3573</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECT MODALS ═══ -->
+  <div class="modal" id="project1-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body">
+        <h3>Nama Project #1</h3>
+        <p>Deskripsi lengkap project dengan detail lebih jauh tentang apa yang dikerjakan, tantangan yang dihadapi, dan solusi yang diimplementasikan.</p>
+        <div class="modal-highlight">
+          <strong>Masalah:</strong> Sistem yang lama tidak scalable dan performa jelek
+        </div>
+        <div class="modal-highlight">
+          <strong>Solusi:</strong> Migrasi ke Spring Boot dengan arsitektur microservices
+        </div>
+        <div class="modal-highlight">
+          <strong>Hasil:</strong> Peningkatan performa 70% dan dapat handle 10x lebih banyak user
+        </div>
+        <div class="modal-tech">
+          <strong>Tech Stack:</strong>
+          <div style="margin-top: 0.5rem;"><span class="modal-tag">Java</span><span class="modal-tag">Spring Boot</span><span class="modal-tag">MySQL</span><span class="modal-tag">Docker</span><span class="modal-tag">REST API</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="project2-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body">
+        <h3>Nama Project #2</h3>
+        <p>Deskripsi lengkap project dengan detail lebih jauh tentang apa yang dikerjakan, tantangan yang dihadapi, dan solusi yang diimplementasikan.</p>
+        <div class="modal-highlight">
+          <strong>Masalah:</strong> Aplikasi desktop yang sulit dimaintain dan tidak bisa di-update
+        </div>
+        <div class="modal-highlight">
+          <strong>Solusi:</strong> Rewrite ke .NET dengan WPF dan Windows Service untuk backend
+        </div>
+        <div class="modal-highlight">
+          <strong>Hasil:</strong> Maintenance lebih mudah, update cepat, user experience lebih baik
+        </div>
+        <div class="modal-tech">
+          <strong>Tech Stack:</strong>
+          <div style="margin-top: 0.5rem;"><span class="modal-tag">C#</span><span class="modal-tag">.NET</span><span class="modal-tag">PostgreSQL</span><span class="modal-tag">WPF</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="project3-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body">
+        <h3>Nama Project #3</h3>
+        <p>Deskripsi lengkap project dengan detail lebih jauh tentang apa yang dikerjakan, tantangan yang dihadapi, dan solusi yang diimplementasikan.</p>
+        <div class="modal-highlight">
+          <strong>Masalah:</strong> UMKM butuh website toko online yang mudah di-manage
+        </div>
+        <div class="modal-highlight">
+          <strong>Solusi:</strong> Bangun website e-commerce dengan Laravel dan Laravel Filament untuk admin panel
+        </div>
+        <div class="modal-highlight">
+          <strong>Hasil:</strong> UMKM bisa kelola inventory sendiri, penjualan online meningkat 300%
+        </div>
+        <div class="modal-tech">
+          <strong>Tech Stack:</strong>
+          <div style="margin-top: 0.5rem;"><span class="modal-tag">Laravel</span><span class="modal-tag">PHP</span><span class="modal-tag">MySQL</span><span class="modal-tag">Tailwind CSS</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p>&copy; 2026 Gerlando Aryaf. Built with <span class="heart">&hearts;</span> — opencode in da house.</p>
+    <button class="scroll-top-btn" id="scrollTopBtn" title="Scroll to top">↑</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
