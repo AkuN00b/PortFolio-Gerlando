@@ -881,6 +881,10 @@ body.dark-mode .section-text {
   color: #cbd5e1;
 }
 
+body.dark-mode .section-text strong {
+  color: #f1f5f9;
+}
+
 body.dark-mode .skill-card {
   background: #1e293b;
   border-color: #334155;
